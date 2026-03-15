@@ -20,7 +20,7 @@ import { Version } from './entities/version.entity';
       password: process.env.DB_PASSWORD || 'postgres',
       database: process.env.DB_DATABASE || 'docvault',
       entities: [User, Document, Version],
-      synchronize: true, // Disable in production
+      synchronize: false, // Disabling in favor of migrations,
     }),
     AuthModule,
     UsersModule,
